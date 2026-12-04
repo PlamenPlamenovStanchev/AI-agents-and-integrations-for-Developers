@@ -1,0 +1,7 @@
+{
+  "code_cells": 21,
+  "markdown_cells": 23,
+  "all_code_cells_followed_by_explanation": true,
+  "syntax_issues": [],
+  "runtime_validation": "Framework runtime not executed in this environment because langgraph/langchain-openrouter are not installed."
+}

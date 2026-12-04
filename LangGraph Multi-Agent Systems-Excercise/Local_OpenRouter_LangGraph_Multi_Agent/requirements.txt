@@ -1,0 +1,5 @@
+python-dotenv>=1.0
+pydantic>=2.7
+langgraph>=1.2.25,<2.0
+langchain-openrouter>=0.3.0,<0.4
+ipykernel>=6.29
